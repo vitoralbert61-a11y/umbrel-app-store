@@ -1,0 +1,43 @@
+manifestVersion: 1
+id: vitor-sonora
+category: media
+name: Sonora
+version: "1.6.0"
+tagline: Suas músicas no Umbrel, tocando no celular e no navegador
+icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/icon.png
+description: >-
+  O Sonora é um player de música no estilo dos apps de streaming que fica no seu Umbrel.
+
+
+  As músicas ficam na pasta Músicas do app Arquivos do Umbrel. O que você já tiver lá aparece sozinho, organizado por artista e álbum, com as capas.
+
+
+  - Início com escolhas rápidas, mixes por artista e "Ouvir de novo"
+
+  - Álbuns, artistas, playlists, músicas curtidas e busca
+
+  - Fila que nunca acaba: continua com músicas do mesmo estilo
+
+  - Enviar músicas pelo navegador ou pelo celular
+
+  - App Android com player nativo, controles na tela de bloqueio e download para ouvir sem internet (em casa ou pelo Tailscale)
+
+
+  O app de celular acessa o Sonora direto pela porta 4600, por isso o Sonora não pede o login do Umbrel.
+releaseNotes: >-
+  Primeira versão na loja.
+developer: Vitor
+website: https://github.com/vitoralbert61-a11y/umbrel-app-store
+dependencies: []
+repo: https://github.com/vitoralbert61-a11y/umbrel-app-store
+support: https://github.com/vitoralbert61-a11y/umbrel-app-store/issues
+port: 4600
+gallery:
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/1.png
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/2.png
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/3.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Vitor
+submission: https://github.com/vitoralbert61-a11y/umbrel-app-store

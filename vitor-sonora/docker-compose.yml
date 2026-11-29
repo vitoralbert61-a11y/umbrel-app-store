@@ -1,0 +1,27 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <id-do-app>_<serviço>_1
+      APP_HOST: vitor-sonora_web_1
+      APP_PORT: 4600
+      # o app de celular fala direto com o Sonora (sem o login do Umbrel)
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/vitoralbert61-a11y/sonora:1.6.0
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      TZ: America/Sao_Paulo
+      # relê a pasta de músicas a cada 30 min (0 = só pelo botão)
+      SCAN_INTERVAL_MIN: "30"
+      # senha opcional do Sonora (vazio = não pede senha)
+      APP_PASSWORD: ""
+    volumes:
+      # biblioteca, playlists e capas
+      - ${APP_DATA_DIR}/data:/data
+      # pasta "Músicas" do app Arquivos do Umbrel
+      - ${UMBREL_ROOT}/home/Músicas:/music

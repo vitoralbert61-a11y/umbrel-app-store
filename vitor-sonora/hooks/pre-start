@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="${APP_DATA_DIR:-$(readlink -f "$(dirname "${BASH_SOURCE[0]}")/..")}"
+DATA_DIR="${APP_DATA_ROOT:-${APP_DIR}/data}"
+ROOT="${UMBREL_ROOT:-$(readlink -f "${APP_DIR}/../..")}"
+MUSIC_DIR="${ROOT}/home/Músicas"
+
+# pasta Músicas do app Arquivos, com o dono certo
+mkdir -p "${MUSIC_DIR}" "${DATA_DIR}"
+if [[ "$(stat -c "%u:%g" "${MUSIC_DIR}")" != "1000:1000" ]]; then
+	chown 1000:1000 "${MUSIC_DIR}"
+fi
+
+# traz playlists e biblioteca da instalação manual antiga (~/sonora-data), uma vez só
+OLD_DATA="$(dirname "${ROOT}")/sonora-data"
+if [[ ! -f "${DATA_DIR}/library.json" && ! -f "${DATA_DIR}/playlists.json" && -d "${OLD_DATA}" ]]; then
+	cp -a "${OLD_DATA}/." "${DATA_DIR}/"
+fi
+chown -R 1000:1000 "${DATA_DIR}"
+
+# a instalação manual antiga usa a mesma porta (4600): desliga ela para não brigar
+# (não apaga nada; dá para religar com: sudo docker start sonora)
+if command -v docker >/dev/null 2>&1; then
+	if docker container inspect sonora >/dev/null 2>&1; then
+		docker update --restart=no sonora >/dev/null 2>&1 || true
+		docker stop sonora >/dev/null 2>&1 || true
+	fi
+fi

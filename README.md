@@ -5,6 +5,7 @@ Apps próprios para o umbrelOS, que instalam pela App Store como qualquer outro 
 | App | O que faz | Porta |
 |---|---|---|
 | **Lumen** | Galeria de fotos com backup automático do celular | 4700 |
+| **Sonora** | Player de música com app Android e download para ouvir offline | 4600 |
 
 ## Como adicionar a loja no Umbrel
 1. Abra a **App Store** do Umbrel.
@@ -26,3 +27,16 @@ Antes de instalar pela loja, desligue a versão antiga pelo terminal do Umbrel:
 cd ~/lumen && sudo docker compose down
 ```
 As fotos continuam na pasta Fotos. Álbuns e favoritos são trazidos sozinhos da pasta antiga (`~/lumen-data`) na primeira vez que o app abre.
+
+## Sonora
+- As músicas ficam na pasta **Músicas** do app Arquivos.
+- Endereço do app: `http://umbrel.local:4600`, ou `http://IP-do-Tailscale:4600` fora de casa.
+- O app Android usa a mesma porta 4600 (não precisa mudar nada nele).
+
+### Se o Sonora já estava instalado "na mão" (com docker compose)
+Não precisa fazer nada: ao instalar pela loja, o Umbrel desliga a versão antiga sozinho (ela usava a mesma porta)
+e traz a biblioteca e as playlists da pasta antiga (`~/sonora-data`). As músicas continuam na pasta Músicas.
+Depois que tudo estiver funcionando, dá para apagar a versão antiga pelo terminal do Umbrel:
+```bash
+cd ~/sonora && sudo docker compose down
+```
