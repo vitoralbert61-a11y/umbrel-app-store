@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-sonora
 category: media
 name: Sonora
-version: "1.6.0"
+version: "1.7.0"
 tagline: Suas músicas no Umbrel, tocando no celular e no navegador
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/icon.png
 description: >-
@@ -23,9 +23,14 @@ description: >-
   - App Android com player nativo, controles na tela de bloqueio e download para ouvir sem internet (em casa ou pelo Tailscale)
 
 
-  O app de celular acessa o Sonora direto pela porta 4600, por isso o Sonora não pede o login do Umbrel.
+  - Usuários: cada pessoa entra com usuário e senha e tem as próprias playlists, curtidas e histórico
+
+
+  No primeiro acesso você cria o administrador. O app de celular acessa o Sonora direto pela porta 4600, por isso o Sonora usa o próprio login e não o do Umbrel.
 releaseNotes: >-
-  Primeira versão na loja.
+  Usuários com login: cada pessoa tem as próprias playlists, curtidas, mais tocadas e "Ouvir de novo".
+  No primeiro acesso, crie o administrador (ele fica com as playlists que já existiam).
+  Só o administrador envia músicas, atualiza a biblioteca e cria/apaga usuários (menu do círculo no canto de cima → Usuários).
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []

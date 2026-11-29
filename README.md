@@ -32,6 +32,9 @@ As fotos continuam na pasta Fotos. Álbuns e favoritos são trazidos sozinhos da
 - As músicas ficam na pasta **Músicas** do app Arquivos.
 - Endereço do app: `http://umbrel.local:4600`, ou `http://IP-do-Tailscale:4600` fora de casa.
 - O app Android usa a mesma porta 4600 (não precisa mudar nada nele).
+- **Usuários:** no primeiro acesso o Sonora pede para criar o **administrador** (ele fica com as playlists que já existiam).
+  Para criar outras pessoas: círculo com a inicial (canto de cima) → **Usuários** → **Novo usuário**.
+  Todos ouvem as mesmas músicas; cada um tem as próprias playlists, curtidas e histórico.
 
 ### Se o Sonora já estava instalado "na mão" (com docker compose)
 Não precisa fazer nada: ao instalar pela loja, o Umbrel desliga a versão antiga sozinho (ela usava a mesma porta)
