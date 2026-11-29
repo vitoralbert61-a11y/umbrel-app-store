@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.0.1"
+version: "1.1.0"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -25,9 +25,19 @@ description: >-
   - App Android com backup automático da câmera (em casa ou pelo Tailscale)
 
 
-  O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen não pede o login do Umbrel.
+  Cada pessoa entra com o próprio usuário e senha e vê só as fotos dela. Na primeira vez que abrir, crie a conta do administrador; os outros usuários são criados em Ajustes.
+
+
+  O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Primeira versão na loja.
+  Usuários separados: cada pessoa entra com usuário e senha e vê só as próprias fotos, álbuns e lixeira.
+
+
+  - Na primeira vez que abrir, crie a conta do administrador
+
+  - O administrador cria e apaga usuários em Ajustes
+
+  - As fotos de cada um ficam em Fotos / Nome
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
