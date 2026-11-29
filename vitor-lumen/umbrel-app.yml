@@ -1,0 +1,45 @@
+manifestVersion: 1
+id: vitor-lumen
+category: files
+name: Lumen
+version: "1.0.1"
+tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
+icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
+description: >-
+  O Lumen é uma galeria de fotos no estilo Google Fotos que fica no seu Umbrel.
+
+
+  As fotos ficam na pasta Fotos do app Arquivos do Umbrel. O que você já tiver lá aparece sozinho.
+
+
+  - Linha do tempo por dia, com trilho de datas e "Neste dia"
+
+  - Visualizador com gestos, zoom e vídeos
+
+  - Álbuns, favoritos, vídeos, pastas e busca por data
+
+  - Lixeira de 30 dias
+
+  - Não guarda fotos repetidas
+
+  - App Android com backup automático da câmera (em casa ou pelo Tailscale)
+
+
+  O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen não pede o login do Umbrel.
+releaseNotes: >-
+  Primeira versão na loja.
+developer: Vitor
+website: https://github.com/vitoralbert61-a11y/umbrel-app-store
+dependencies: []
+repo: https://github.com/vitoralbert61-a11y/umbrel-app-store
+support: https://github.com/vitoralbert61-a11y/umbrel-app-store/issues
+port: 4700
+gallery:
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/1.png
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/2.png
+  - https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/3.png
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Vitor
+submission: https://github.com/vitoralbert61-a11y/umbrel-app-store

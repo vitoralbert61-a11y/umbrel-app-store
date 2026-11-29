@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="${APP_DATA_DIR:-$(readlink -f "$(dirname "${BASH_SOURCE[0]}")/..")}"
+DATA_DIR="${APP_DATA_ROOT:-${APP_DIR}/data}"
+ROOT="${UMBREL_ROOT:-$(readlink -f "${APP_DIR}/../..")}"
+PHOTOS_DIR="${ROOT}/home/Fotos"
+
+# pasta Fotos do app Arquivos, com o dono certo
+mkdir -p "${PHOTOS_DIR}" "${DATA_DIR}"
+if [[ "$(stat -c "%u:%g" "${PHOTOS_DIR}")" != "1000:1000" ]]; then
+	chown 1000:1000 "${PHOTOS_DIR}"
+fi
+
+# traz álbuns e favoritos da instalação manual antiga (~/lumen-data), uma vez só
+OLD_DATA="$(dirname "${ROOT}")/lumen-data"
+if [[ ! -f "${DATA_DIR}/lumen.db" && -f "${OLD_DATA}/lumen.db" ]]; then
+	cp -a "${OLD_DATA}/." "${DATA_DIR}/"
+fi
+chown -R 1000:1000 "${DATA_DIR}"

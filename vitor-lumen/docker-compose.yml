@@ -1,0 +1,26 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      # <id-do-app>_<serviço>_1
+      APP_HOST: vitor-lumen_web_1
+      APP_PORT: 4700
+      # o app de celular fala direto com o Lumen (sem o login do Umbrel)
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/vitoralbert61-a11y/lumen:1.0.1
+    user: "1000:1000"
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      TZ: America/Sao_Paulo
+      TRASH_DAYS: "30"
+      # senha opcional do Lumen (vazio = não pede senha)
+      APP_PASSWORD: ""
+    volumes:
+      # banco de dados e miniaturas
+      - ${APP_DATA_DIR}/data:/data
+      # pasta "Fotos" do app Arquivos do Umbrel
+      - ${UMBREL_ROOT}/home/Fotos:/fotos
