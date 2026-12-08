@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.1.0"
+version: "1.2.0"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -22,6 +22,8 @@ description: >-
 
   - Não guarda fotos repetidas
 
+  - Separa as fotos sozinho por conteúdo (Trabalho, Documentos, Lugares...) e aprende com você
+
   - App Android com backup automático da câmera (em casa ou pelo Tailscale)
 
 
@@ -30,14 +32,16 @@ description: >-
 
   O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Usuários separados: cada pessoa entra com usuário e senha e vê só as próprias fotos, álbuns e lixeira.
+  Separadas pelo Lumen: o Lumen olha o conteúdo das fotos e separa sozinho em Trabalho, Documentos e papéis, Prints de tela, Pessoas, Lugares, Comida, Animais e Objetos. Nada é apagado.
 
 
-  - Na primeira vez que abrir, crie a conta do administrador
+  - Ensine o Lumen: selecione fotos e toque em "Separar em…" (ou crie uma categoria sua, ex.: Obra da casa)
 
-  - O administrador cria e apaga usuários em Ajustes
+  - Errou? Selecione e toque em "Não é desta categoria"
 
-  - As fotos de cada um ficam em Fotos / Nome
+  - Transforme qualquer categoria num álbum comum
+
+  - A análise roda no próprio Umbrel; na primeira vez ele baixa o modelo de IA (~150 MB)
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
