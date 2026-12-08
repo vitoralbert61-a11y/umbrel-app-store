@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.3.1"
+version: "1.4.0"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -26,6 +26,8 @@ description: >-
 
   - Reconhece os rostos e agrupa as fotos por pessoa
 
+  - Mostra onde cada foto foi tirada, com mapa, e monta lembranças (viagens, neste dia, resumo do mês)
+
   - App Android com backup automático da câmera (em casa ou pelo Tailscale)
 
 
@@ -34,18 +36,18 @@ description: >-
 
   O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Correções em Pessoas:
+  Lugares e Lembranças.
 
 
-  - Pessoas que aparecem em uma foto só agora também aparecem
+  - Lugar da foto: a cidade e o bairro onde a foto foi tirada (pelo GPS da foto), sem depender de serviço de fora
 
-  - Os rostos são procurados junto com a separação por categorias (antes esperavam ela terminar)
+  - Lugares em Álbuns, com mapa e as fotos de cada cidade; a busca também acha pela cidade
 
-  - Botão ⟳ para procurar de novo (Pessoas e Separadas pelo Lumen)
+  - Lembranças no topo de Fotos: Neste dia, viagens (quando você estava longe de casa), resumo do mês e momentos com uma pessoa
 
-  - O andamento atualiza sozinho e mostra se alguma foto deu erro
+  - As lembranças abrem em tela cheia, passando sozinhas, e podem virar álbum
 
-  - Fotos com rosto também entram em "Pessoas" (ex.: selfie no trabalho fica em Trabalho e em Pessoas)
+  - Fotos de trabalho, documentos e prints não entram nas lembranças
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
