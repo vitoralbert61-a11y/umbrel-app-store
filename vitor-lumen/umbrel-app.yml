@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.2.0"
+version: "1.3.0"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -24,6 +24,8 @@ description: >-
 
   - Separa as fotos sozinho por conteúdo (Trabalho, Documentos, Lugares...) e aprende com você
 
+  - Reconhece os rostos e agrupa as fotos por pessoa
+
   - App Android com backup automático da câmera (em casa ou pelo Tailscale)
 
 
@@ -32,16 +34,18 @@ description: >-
 
   O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Separadas pelo Lumen: o Lumen olha o conteúdo das fotos e separa sozinho em Trabalho, Documentos e papéis, Prints de tela, Pessoas, Lugares, Comida, Animais e Objetos. Nada é apagado.
+  Pessoas: o Lumen acha os rostos nas fotos e junta cada pessoa num grupo só, sem duplicar.
 
 
-  - Ensine o Lumen: selecione fotos e toque em "Separar em…" (ou crie uma categoria sua, ex.: Obra da casa)
+  - Dê nome às pessoas (se usar um nome que já existe, ele junta as duas)
 
-  - Errou? Selecione e toque em "Não é desta categoria"
+  - "Juntar" quando a mesma pessoa aparecer duas vezes
 
-  - Transforme qualquer categoria num álbum comum
+  - "Não é esta pessoa" para tirar uma foto errada
 
-  - A análise roda no próprio Umbrel; na primeira vez ele baixa o modelo de IA (~150 MB)
+  - Nova categoria "TV, filmes e jogos" (fotos de videogame e TV não caem mais em Trabalho)
+
+  - Tudo roda no próprio Umbrel; na primeira vez ele baixa o modelo de rostos (~15 MB)
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
