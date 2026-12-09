@@ -10,7 +10,7 @@ services:
       PROXY_AUTH_ADD: "false"
 
   web:
-    image: ghcr.io/vitoralbert61-a11y/lumen:1.5.0
+    image: ghcr.io/vitoralbert61-a11y/lumen:1.5.1
     user: "1000:1000"
     restart: on-failure
     stop_grace_period: 30s

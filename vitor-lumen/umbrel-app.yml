@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.5.0"
+version: "1.5.1"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -36,7 +36,7 @@ description: >-
 
   O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Novo: fotos repetidas. O Lumen acha arquivos idênticos e cópias da mesma foto (como as do WhatsApp ou reduzidas) e pergunta se você quer apagar as cópias, deixando só 1 de cada. Você escolhe qual fica; as cópias vão para a lixeira e os álbuns e favoritos passam para a que ficou. Fica em Álbuns → Repetidas.
+  Novo: liberar espaço no celular. Com o app Lumen 1.1, em Ajustes você pode apagar do celular as fotos e vídeos que o servidor confirma que já guardou, mantendo as mais recentes se quiser. Inclui também as fotos repetidas da 1.5.0 (Álbuns → Repetidas).
 
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
