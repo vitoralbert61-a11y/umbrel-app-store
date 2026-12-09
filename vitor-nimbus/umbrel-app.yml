@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-nimbus
 category: files
 name: Nimbus
-version: "1.0.0"
+version: "1.2.0"
 tagline: Seus arquivos no Umbrel, no estilo Google Drive
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-nimbus/imagens/icon.png
 description: >-
@@ -24,13 +24,24 @@ description: >-
 
   - Lixeira de 30 dias
 
+  - App Android: abrir, baixar e mandar arquivos de qualquer app pelo Compartilhar
+
+  - Nimbus Sync para Windows: uma pasta do PC que fica igual ao seu Nimbus, nos dois sentidos
+
 
   Cada pessoa entra com o próprio usuário e senha e vê só os arquivos dela. Na primeira vez que abrir, crie a conta do administrador; os outros usuários são criados em Ajustes.
 
 
   O app de celular e o programa do PC acessam o Nimbus direto pela porta 4800, por isso o Nimbus usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Primeira versão: site com pastas, envio retomável, visualizador, busca, Recentes, lixeira e usuários.
+  App Android e Nimbus Sync para Windows.
+
+
+  - App Android: o Nimbus no celular, com download em Downloads/Nimbus, "Abrir com outro app" e "Compartilhar → Nimbus" em qualquer app (envio em segundo plano)
+
+  - Nimbus Sync: a pasta Nimbus do PC fica igual ao seu Meu Drive, nos dois sentidos. Se o mesmo arquivo mudar nos dois lados, fica o mais novo e o outro vai para a lixeira
+
+  - Os dois baixam do repositório Nimbus_app (branches apk e windows)
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
