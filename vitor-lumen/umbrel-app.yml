@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-lumen
 category: files
 name: Lumen
-version: "1.4.1"
+version: "1.5.0"
 tagline: Suas fotos e vídeos no Umbrel, com backup automático do celular
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-lumen/imagens/icon.png
 description: >-
@@ -36,18 +36,8 @@ description: >-
 
   O app de celular acessa o Lumen direto pela porta 4700, por isso o Lumen usa o próprio login em vez do login do Umbrel.
 releaseNotes: >-
-  Lugares e Lembranças.
+  Novo: fotos repetidas. O Lumen acha arquivos idênticos e cópias da mesma foto (como as do WhatsApp ou reduzidas) e pergunta se você quer apagar as cópias, deixando só 1 de cada. Você escolhe qual fica; as cópias vão para a lixeira e os álbuns e favoritos passam para a que ficou. Fica em Álbuns → Repetidas.
 
-
-  - Lugar da foto: a cidade e o bairro onde a foto foi tirada (pelo GPS da foto), sem depender de serviço de fora
-
-  - Lugares em Álbuns, com mapa e as fotos de cada cidade; a busca também acha pela cidade
-
-  - Lembranças no topo de Fotos: Neste dia, viagens (quando você estava longe de casa), resumo do mês e momentos com uma pessoa
-
-  - As lembranças abrem em tela cheia, passando sozinhas, e podem virar álbum
-
-  - Fotos de trabalho, documentos e prints não entram nas lembranças
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
