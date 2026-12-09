@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+APP_DIR="${APP_DATA_DIR:-$(readlink -f "$(dirname "${BASH_SOURCE[0]}")/..")}"
+DATA_DIR="${APP_DATA_ROOT:-${APP_DIR}/data}"
+ROOT="${UMBREL_ROOT:-$(readlink -f "${APP_DIR}/../..")}"
+DRIVE_DIR="${ROOT}/home/Drive"
+
+# pasta Drive do app Arquivos, com o dono certo
+mkdir -p "${DRIVE_DIR}" "${DATA_DIR}"
+if [[ "$(stat -c "%u:%g" "${DRIVE_DIR}")" != "1000:1000" ]]; then
+	chown 1000:1000 "${DRIVE_DIR}"
+fi
+chown -R 1000:1000 "${DATA_DIR}"

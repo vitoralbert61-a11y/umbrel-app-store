@@ -6,6 +6,7 @@ Apps próprios para o umbrelOS, que instalam pela App Store como qualquer outro 
 |---|---|---|
 | **Lumen** | Galeria de fotos com backup automático do celular | 4700 |
 | **Sonora** | Player de música com app Android e download para ouvir offline | 4600 |
+| **Nimbus** | Seus arquivos no estilo Google Drive: pastas, envio, busca e lixeira | 4800 |
 
 ## Como adicionar a loja no Umbrel
 1. Abra a **App Store** do Umbrel.
@@ -43,3 +44,8 @@ Depois que tudo estiver funcionando, dá para apagar a versão antiga pelo termi
 ```bash
 cd ~/sonora && sudo docker compose down
 ```
+
+## Nimbus
+- Os arquivos ficam na pasta **Drive** do app Arquivos, uma pasta para cada usuário (`Drive/<Nome>`).
+- Endereço do app: `http://umbrel.local:4800`, ou `http://IP-do-Tailscale:4800` fora de casa.
+- Na primeira vez, o Nimbus pede para criar a conta do administrador; os outros usuários são criados em Ajustes.

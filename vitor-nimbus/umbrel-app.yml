@@ -1,0 +1,45 @@
+manifestVersion: 1
+id: vitor-nimbus
+category: files
+name: Nimbus
+version: "1.0.0"
+tagline: Seus arquivos no Umbrel, no estilo Google Drive
+icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-nimbus/imagens/icon.png
+description: >-
+  O Nimbus guarda seus arquivos no Umbrel e deixa abrir de qualquer lugar, em casa ou pelo Tailscale.
+
+
+  Os arquivos ficam na pasta Drive do app Arquivos do Umbrel. O que você já tiver lá aparece sozinho.
+
+
+  - Pastas, envio de arquivos e pastas inteiras (arrastar e soltar), sem limite de tamanho
+
+  - O envio continua de onde parou se a conexão cair
+
+  - Baixar arquivo ou pasta inteira (.zip)
+
+  - Abre PDF, imagens, vídeos, áudio e textos sem baixar
+
+  - Renomear, mover, copiar, busca por nome e Recentes
+
+  - Lixeira de 30 dias
+
+
+  Cada pessoa entra com o próprio usuário e senha e vê só os arquivos dela. Na primeira vez que abrir, crie a conta do administrador; os outros usuários são criados em Ajustes.
+
+
+  O app de celular e o programa do PC acessam o Nimbus direto pela porta 4800, por isso o Nimbus usa o próprio login em vez do login do Umbrel.
+releaseNotes: >-
+  Primeira versão: site com pastas, envio retomável, visualizador, busca, Recentes, lixeira e usuários.
+developer: Vitor
+website: https://github.com/vitoralbert61-a11y/umbrel-app-store
+dependencies: []
+repo: https://github.com/vitoralbert61-a11y/umbrel-app-store
+support: https://github.com/vitoralbert61-a11y/umbrel-app-store/issues
+port: 4800
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: Vitor
+submission: https://github.com/vitoralbert61-a11y/umbrel-app-store
