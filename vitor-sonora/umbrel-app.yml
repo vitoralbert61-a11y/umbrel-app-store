@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-sonora
 category: media
 name: Sonora
-version: "1.10.0"
+version: "1.10.1"
 tagline: Suas músicas no Umbrel, tocando no celular e no navegador
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/icon.png
 description: >-
@@ -28,9 +28,9 @@ description: >-
 
   No primeiro acesso você cria o administrador. O app de celular acessa o Sonora direto pela porta 4600, por isso o Sonora usa o próprio login e não o do Umbrel.
 releaseNotes: >-
-  Meus estilos: no primeiro login cada pessoa escolhe os estilos de que gosta, entre os que existem na sua biblioteca,
-  e o Início passa a ser só dela. Cada prateleira, mix e fila automática toca um estilo só, sem misturar. Dá para mudar
-  depois em Menu, Meus estilos. O visual também é novo, com cartões por estilo e a cor da capa no fundo.
+  O Sonora no computador ganhou um desenho próprio: menu ao lado, barra do player embaixo com tempo, fila e volume,
+  player em duas colunas com a fila sempre à vista e setas para rolar as listas com o mouse. No celular nada muda.
+  A versão 1.10.0 trouxe Meus estilos, em que cada pessoa escolhe os estilos de que gosta, sem misturar.
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
