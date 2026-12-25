@@ -2,7 +2,7 @@ manifestVersion: 1
 id: vitor-sonora
 category: media
 name: Sonora
-version: "1.9.0"
+version: "1.9.1"
 tagline: Suas músicas no Umbrel, tocando no celular e no navegador
 icon: https://raw.githubusercontent.com/vitoralbert61-a11y/umbrel-app-store/main/vitor-sonora/imagens/icon.png
 description: >-
@@ -28,9 +28,8 @@ description: >-
 
   No primeiro acesso você cria o administrador. O app de celular acessa o Sonora direto pela porta 4600, por isso o Sonora usa o próprio login e não o do Umbrel.
 releaseNotes: >-
-  Reprodução automática mais fiel ao estilo: o mix de Flashback (ou de qualquer estilo) não puxa mais músicas de
-  outros estilos; parcerias como "Teto & Matuê" são reconhecidas; pular duas vezes um artista no mix tira ele daquele
-  estilo; e no menu de cada música dá para corrigir o estilo (o administrador move o arquivo para a pasta certa).
+  Mais leve na rede: a biblioteca e as telas agora vão compactadas para o celular e o navegador, então o Sonora abre
+  mais rápido fora de casa (Tailscale e 4G). Combina com o app Android 1.12, que ficou bem menor e gasta menos bateria.
 developer: Vitor
 website: https://github.com/vitoralbert61-a11y/umbrel-app-store
 dependencies: []
